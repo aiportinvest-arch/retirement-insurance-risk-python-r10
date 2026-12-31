@@ -7,7 +7,7 @@ from pathlib import Path
 
 root = os.environ.get("AIPORT_ROOT")
 if not root or not (Path(root) / "site" / "data" / "in_ledger.json").is_file():
-    print("사이트 소스가 없으면 try/out/ 출력을 읽는다")
+    print("사이트 소스가 없으면 ch21/out/ 출력을 읽는다")
     sys.exit(2)
 assets = Path(root) / "site" / "assets"
 ledger = Path(root) / "site" / "data" / "in_ledger.json"
